@@ -1,0 +1,53 @@
+# Corgi Render
+
+**GPU path tracing for Houdini Solaris** &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; NVIDIA RTX
+
+![Evening on the river, with a timber house, a boat and sunset reflected in the water](images/evening.jpg)
+
+*Evening on the River* · The village, trees, water and sky were built procedurally. The original 4096 × 2048 frame traces 4.66 million triangles at 256 samples per pixel.
+
+[Beta builds](https://github.com/Buap/CorgiRender/releases) &nbsp; / &nbsp; [Manual installation](INSTALL.md) &nbsp; / &nbsp; [Report an issue](https://github.com/Buap/CorgiRender/issues/new/choose)
+
+## Work in Solaris
+
+Select **Corgi Render** in the Solaris viewport to light a USD stage. Adjust materials interactively, then use a USD Render ROP for the final frame. The first beta targets Houdini **22.0.466** and **22.0.508** on Windows. Each build has its own ZIP and Houdini package file. No installer is needed.
+
+| Workflow | Features to try |
+|---|---|
+| Look development | MaterialX, Corgi Noise, curvature and occlusion masks, weathering, mask preview |
+| Scene assembly | USD proxies, instancing, UDIM textures, displacement and volumes |
+| Compositing | Multilayer EXR, direct and indirect lighting, emission, transmission, light groups and Cryptomatte |
+
+## Fieldwork 52
+
+![Blue tractor on a muddy road with dust and worn paint](images/fieldwork.png)
+
+The tractor started as 123 meshes generated in Python. Its final look combines 18 editable materials. Curvature picks out worn paint, while proximity to the road controls where mud meets the tyres.
+
+| Paint and metal | Rear assembly |
+|---|---|
+| ![Paint wear around the grille and headlamp](images/paint.png) | ![Rear view of the tractor in a studio](images/rear.png) |
+
+## Mechanical Sky
+
+![A brass orrery on an inlaid table illuminated by a lamp](images/orrery.png)
+
+*Mechanical Sky* · A desk-sized solar system. The brass rings and fine gear teeth put small highlights and reflections side by side in a single 4K frame.
+
+<details>
+<summary>Open the close-up</summary>
+
+![Detail of the miniature planets and concentric brass rings](images/gears.png)
+
+</details>
+
+## About these images
+
+These are Corgi Render development renders of Houdini and USD scenes. The gallery shows display versions, including tone mapping and finishing. The scenes and tooling were built with AI coding assistance. The images are examples from development, not benchmark comparisons between renderers.
+
+## Beta notes
+
+- **Free for non-commercial use.** Please read the [beta terms](LICENSE.txt) before using a build. This repository distributes documentation and packaged builds. The renderer source is private.
+- An experimental image signature can be enabled for final batch renders. It modifies the RGB of Beauty and lighting passes and carries no user or machine identifier. [Details and settings](INSTALL.md#image-signature).
+- Rare CUDA failures have been observed on long or demanding renders. Check output before starting a long sequence. Denoising can cause flicker on small moving highlights. Experimental texture streaming is still under evaluation.
+- Please include the exact Houdini build, graphics card, driver, render mode and a small reproduction in [bug reports](https://github.com/Buap/CorgiRender/issues). Remove private paths and client assets first.

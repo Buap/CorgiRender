@@ -1,0 +1,21 @@
+Corgi Render Non-Commercial Beta License
+
+Copyright 2026 Corgi Render contributors. All rights reserved.
+
+You may install and use this beta free of charge for non-commercial
+projects, including personal artwork, unpaid learning, non-commercial
+research and a personal portfolio. You may publish the resulting images
+and videos for those purposes.
+
+Commercial work, paid services and monetized use require separate
+permission from the rights holder. If your use is uncertain, please
+contact the maintainer through the CorgiRender repository before use.
+
+This permission covers use of the packaged software. It does not grant
+permission to redistribute the software, sublicense it or republish the
+gallery artwork. Please share the official download link instead.
+Third-party components remain subject to their own terms, which prevail
+for those components. Applicable statutory rights are unaffected.
+
+The beta is supplied as is, without warranties of any kind to the
+extent permitted by law. Test on copies and verify output before use.

@@ -1,0 +1,30 @@
+name: Render or installation issue
+description: Report a reproducible problem with the Corgi Render beta
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Corgi Render and exact Houdini versions
+      placeholder: 0.1.0-beta.1 / Houdini 22.0.508
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU, VRAM and driver version
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did this happen?
+      options:
+        - Package installation
+        - Solaris viewport
+        - USD Render ROP or husk
+        - Other
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps, expected result and actual result
+      description: Include resolution, samples, denoising and the first error. Remove private paths, client data and confidential assets.
+    validations:
+      required: true
