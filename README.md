@@ -6,7 +6,15 @@
 
 *Evening on the River* · The village, trees, water and sky were built procedurally. The original 4096 × 2048 frame traces 4.66 million triangles at 256 samples per pixel.
 
-[Beta builds](https://github.com/Buap/CorgiRender/releases) &nbsp; / &nbsp; [Manual installation](INSTALL.md) &nbsp; / &nbsp; [Report an issue](https://github.com/Buap/CorgiRender/issues/new/choose)
+[Download the beta](https://github.com/Buap/CorgiRender/releases/tag/v0.1.0-beta.1) &nbsp; / &nbsp; [Manual installation](INSTALL.md) &nbsp; / &nbsp; [Report an issue](https://github.com/Buap/CorgiRender/issues/new/choose)
+
+## The Kitchen · a 16-second loop
+
+[![A late-night toast at a small kitchen table, with a mouse helping itself to cheese](images/kitchen.gif)](https://github.com/Buap/CorgiRender/releases/download/v0.1.0-beta.1/Kitchen_v09_1920_Loop.mp4)
+
+**[Download the full loop · MP4 · 1920 × 1280 · 24 fps](https://github.com/Buap/CorgiRender/releases/download/v0.1.0-beta.1/Kitchen_v09_1920_Loop.mp4)** &nbsp; · &nbsp; [Scene credits](CREDITS.md)
+
+Watch the corkscrew curls as Mateo lifts his glass. The animation was assembled in Blender and rendered in Houdini Solaris using Corgi Render. The main pass used 128 samples per pixel. A second camera followed Mateo's head for a 512-sample hair pass, composited with Cryptomatte. All 384 frames are in the MP4. The preview above runs at 12 fps.
 
 ## Work in Solaris
 
@@ -43,7 +51,7 @@ The tractor started as 123 meshes generated in Python. Its final look combines 1
 
 ## About these images
 
-These are Corgi Render development renders of Houdini and USD scenes. The gallery shows display versions, including tone mapping and finishing. The scenes and tooling were built with AI coding assistance. The images are examples from development, not benchmark comparisons between renderers.
+These are Corgi Render development renders of Houdini and USD scenes. The gallery shows display versions, including tone mapping and finishing. The scenes and tooling were built with AI coding assistance. See [scene credits](CREDITS.md) for third-party contributions.
 
 ## Beta notes
 

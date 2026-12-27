@@ -23,6 +23,8 @@ In this mode final batch renders carry a fixed RGB variation of up to ±1% in li
 
 ## Rendering and troubleshooting
 
+- **Use an output directory without spaces for Checked EXR**, for example `D:/renders/shot01`. On Houdini 22.0.508 the prerender check failed when the output folder contained a space. The plugin itself can be installed in a folder with spaces.
+
 - For disk output select Corgi Render on the USD Render ROP. The **Corgi Checked EXR** shelf action enables output validation for a single EXR product. It uses Houdini's bundled Python and husk. A zero exit status from plain husk alone is insufficient to confirm a good frame.
 - For a raw additive composite disable denoising and add emission, diffuse direct and indirect, specular direct and indirect, and transmission in linear space. Combined diffuse and specular replace their respective pairs. Avoid adding the light groups again.
 - If the renderer is missing, verify the exact build, JSON syntax, extraction path and that the file extension is `.json`. Remove duplicate Corgi or legacy ABsRender package entries for the same build. Check the Package Browser in Houdini.
