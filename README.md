@@ -6,7 +6,7 @@
 
 *Evening on the River* · The village, trees, water and sky were built procedurally. The original 4096 × 2048 frame traces 4.66 million triangles at 256 samples per pixel.
 
-[Download the beta](https://github.com/Buap/CorgiRender/releases/tag/v0.1.0-beta.1) &nbsp; / &nbsp; [Manual installation](INSTALL.md) &nbsp; / &nbsp; [Report an issue](https://github.com/Buap/CorgiRender/issues/new/choose)
+[Download the beta](https://github.com/Buap/CorgiRender/releases/tag/v0.1.0-beta.1) &nbsp; / &nbsp; [Install](INSTALL.md) &nbsp; / &nbsp; **[Artist guide](docs/README.md)** &nbsp; / &nbsp; [Material recipes](docs/materials.md) &nbsp; / &nbsp; [Report an issue](https://github.com/Buap/CorgiRender/issues/new/choose)
 
 ## The Kitchen · a 16-second loop
 
@@ -26,7 +26,7 @@ Select **Corgi Render** in the Solaris viewport to light a USD stage. Adjust mat
 | Scene assembly | USD proxies, instancing, UDIM textures, displacement and volumes |
 | Compositing | Multilayer EXR, direct and indirect lighting, emission, transmission, light groups and Cryptomatte |
 
-## Fieldwork 52
+## Procedural materials · Fieldwork 52
 
 ![Blue tractor on a muddy road with dust and worn paint](images/fieldwork.png)
 
@@ -35,6 +35,22 @@ The tractor started as 123 meshes generated in Python. Its final look combines 1
 | Paint and metal | Rear assembly |
 |---|---|
 | ![Paint wear around the grille and headlamp](images/paint.png) | ![Rear view of the tractor in a studio](images/rear.png) |
+
+### Let the ground shade the tyres
+
+![Rear tyre comparison. Dry rubber on the left and soil transferred from the road on the right](images/contact.png)
+
+The only change between these renders is the source group on the road. **Corgi Proximity Mask** controls how far the effect reaches. **Corgi Surface Blend** samples the road material at contact. [Build the effect](docs/materials.md#mud-from-the-road).
+
+- **Dirt and wear** — combine ambient occlusion, curvature, position and noise. Preview the mask on your model before adjusting the finish.
+- **Material blending** — drive colour, roughness, metalness and normals with one mask. Height Blend lets high spots show through a partial coat.
+- **Weathering** — collect dust on upward-facing surfaces, break up chipped edges or place a waterline in world space.
+
+### Blender workflows
+
+**Available now** · Eight Blender-style MaterialX nodes, including Mapping, Noise Texture, Voronoi Texture and Brick Texture, inside the Corgi Render Material Builder. [See the complete list](docs/materials.md#blender-nodes).
+
+**Planned** · A Blender → Houdini converter to transfer scenes and translate supported material graphs. Automatic conversion is outside the current beta. Coverage and release timing are still open.
 
 ## Mechanical Sky
 
