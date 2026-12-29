@@ -2,11 +2,17 @@
 
 **GPU path tracing for Houdini Solaris** &nbsp; · &nbsp; Windows x64 &nbsp; · &nbsp; NVIDIA RTX
 
+**Beta 2** · Free for [non-commercial use](LICENSE.txt). Choose the ZIP that matches your exact Houdini build.
+
+[Houdini 22.0.508 · ZIP](https://github.com/Buap/CorgiRender/releases/download/v0.1.0-beta.2/CorgiRender-0.1.0-beta.2-Houdini-22.0.508-win64.zip) &nbsp; / &nbsp; [Houdini 22.0.466 · ZIP](https://github.com/Buap/CorgiRender/releases/download/v0.1.0-beta.2/CorgiRender-0.1.0-beta.2-Houdini-22.0.466-win64.zip) &nbsp; / &nbsp; [SHA-256](https://github.com/Buap/CorgiRender/releases/download/v0.1.0-beta.2/SHA256SUMS.txt) &nbsp; / &nbsp; [Manual installation](INSTALL.md)
+
 ![Evening on the river, with a timber house, a boat and sunset reflected in the water](images/evening.jpg)
 
 *Evening on the River* · The village, trees, water and sky were built procedurally. The original 4096 × 2048 frame traces 4.66 million triangles at 256 samples per pixel.
 
-[Download the beta](https://github.com/Buap/CorgiRender/releases/tag/v0.1.0-beta.1) &nbsp; / &nbsp; [Install](INSTALL.md) &nbsp; / &nbsp; **[Artist guide](docs/README.md)** &nbsp; / &nbsp; [Material recipes](docs/materials.md) &nbsp; / &nbsp; [Report an issue](https://github.com/Buap/CorgiRender/issues/new/choose)
+[Release notes](https://github.com/Buap/CorgiRender/releases/tag/v0.1.0-beta.2) &nbsp; / &nbsp; **[Artist guide](docs/README.md)** &nbsp; / &nbsp; [Material recipes](docs/materials.md) &nbsp; / &nbsp; [Report an issue](https://github.com/Buap/CorgiRender/issues/new/choose)
+
+**[New in Beta 2](docs/beta2.md)** · Layer scratches and rust over paint, pair flakes with glints, add drip marks and inspect noisy regions of a multipart EXR. New AOVs separate direct and indirect transmission and identify surfaces in reflections and behind glass. [Beta 1](https://github.com/Buap/CorgiRender/releases/tag/v0.1.0-beta.1) remains available.
 
 ## The Kitchen · a 16-second loop
 
@@ -18,7 +24,7 @@ Watch the corkscrew curls as Mateo lifts his glass. The animation was assembled 
 
 ## Work in Solaris
 
-Select **Corgi Render** in the Solaris viewport to light a USD stage. Adjust materials interactively, then use a USD Render ROP for the final frame. The first beta targets Houdini **22.0.466** and **22.0.508** on Windows. Each build has its own ZIP and Houdini package file. No installer is needed.
+Select **Corgi Render** in the Solaris viewport to light a USD stage. Adjust materials interactively, then use a USD Render ROP for the final frame. Beta 2 targets Houdini **22.0.466** and **22.0.508** on Windows. Each build has its own ZIP and Houdini package file. No installer is needed.
 
 | Workflow | Features to try |
 |---|---|

@@ -2,7 +2,7 @@
 
 Use the ZIP matching **the entire Houdini build number** on Windows x64 with an NVIDIA RTX GPU. Look up the build in Help → About Houdini. Each archive contains one build and one matching JSON file. The two versions can share the same Houdini preferences directory.
 
-1. Close Houdini. Get the matching package from [Releases](https://github.com/Buap/CorgiRender/releases). Choose an asset named `CorgiRender-0.1.0-beta.1-Houdini-22.0.508-win64.zip` or the corresponding 22.0.466 build. GitHub's automatic source archives contain the public documentation and gallery only.
+1. Close Houdini. Get the matching package from [Releases](https://github.com/Buap/CorgiRender/releases). Choose an asset named `CorgiRender-0.1.0-beta.2-Houdini-22.0.508-win64.zip` or the corresponding 22.0.466 build. GitHub's automatic source archives contain the public documentation and gallery only.
 2. Extract the folder somewhere permanent, for example `D:/Renderers/CorgiRender-22.0.508`. The folder should contain `houdini`, `plugin` and the package JSON.
 3. Open `CorgiRender-22.0.508.json` in a text editor. Change **only** the value of `ABSRENDER_ROOT` to the extracted folder. Use forward slashes. Keep the quotes and the build condition.
 
@@ -22,6 +22,8 @@ The beta includes an experimental, shared NC1 pattern. The default package leave
 In this mode final batch renders carry a fixed RGB variation of up to ±1% in linear light. The same factor is applied to Beauty and each lighting contribution so the mark survives a normal additive composite. Alpha, IDs, Cryptomatte, technical passes and interactive previews are excluded. The renderer also reports the scheme version in EXR metadata. NC1 does not identify a user or device. It can become visible on smooth surfaces and may disappear after processing. It cannot establish authorship.
 
 ## Rendering and troubleshooting
+
+- For an optional local troubleshooting report, use **Corgi Render Diagnostics** in the Solaris network Tab menu before reproducing the issue. [Review the data and how to share it](https://github.com/Buap/CorgiRender/blob/main/docs/beta2.md#local-diagnostics).
 
 - **Use an output directory without spaces for Checked EXR**, for example `D:/renders/shot01`. On Houdini 22.0.508 the prerender check failed when the output folder contained a space. The plugin itself can be installed in a folder with spaces.
 

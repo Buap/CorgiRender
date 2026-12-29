@@ -2,6 +2,8 @@
 
 [Artist guide](README.md) · [Gallery](../README.md) · [Installation](../INSTALL.md)
 
+**Beta 2** · Try [Scratches, Flakes, Glints, Rust and Leaks](beta2.md#five-surface-masks). For worn metal, connect Corgi Rust to the mask on Corgi Material Blender, then feed Corgi Scratches into the Rust node's Input Mask to confine oxidation to damaged paint.
+
 Inside a Solaris **Material Library**, use Tab and search for **Corgi Render Material Builder**. The builder starts with an OpenPBR surface. For a faster start, create one of the prepared materials directly in the Material Library, assign it to a mesh and open the resulting graph.
 
 | Start with | What to look for |

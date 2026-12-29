@@ -5,7 +5,7 @@ body:
     id: versions
     attributes:
       label: Corgi Render and exact Houdini versions
-      placeholder: 0.1.0-beta.1 / Houdini 22.0.508
+      placeholder: 0.1.0-beta.2 / Houdini 22.0.508
     validations:
       required: true
   - type: input
@@ -19,6 +19,8 @@ body:
       options:
         - Package installation
         - Solaris viewport
+        - Material builder or surface masks
+        - Render passes or Noise Inspector
         - USD Render ROP or husk
         - Other
   - type: textarea
@@ -28,3 +30,8 @@ body:
       description: Include resolution, samples, denoising and the first error. Remove private paths, client data and confidential assets.
     validations:
       required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional diagnostics from Beta 2
+      description: "For a crash, review the [local diagnostics guide](https://github.com/Buap/CorgiRender/blob/main/docs/beta2.md#local-diagnostics). Paste only the relevant lines after removing sensitive information. This issue is public."

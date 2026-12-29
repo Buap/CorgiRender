@@ -1,5 +1,7 @@
 # Corgi Render · Artist guide
 
+[Beta 2 guide](beta2.md) · Surface finishes, transmission AOVs, secondary surface IDs, Noise Inspector and local diagnostics.
+
 [Overview](../README.md) · [Install](../INSTALL.md) · [Material recipes](materials.md) · [Beta builds](https://github.com/Buap/CorgiRender/releases)
 
 Start with a small lit scene. Once it works, try a preset on an object with seams or bevels. A perfectly smooth sphere is useful for lighting but gives a dirt mask very little to work with.
