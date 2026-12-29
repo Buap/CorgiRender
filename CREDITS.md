@@ -28,3 +28,9 @@ The BlenderKit source list for the scene is reproduced below. Thanks to the arti
 | [White Door Old Retro](https://www.blendkit.com/asset-gallery-detail/d3994346-876b-4580-bc57-8bdba47ed96c/) | Free poly | cc_zero |
 | [Dry Tree](https://www.blendkit.com/asset-gallery-detail/11ce613a-1943-4774-8567-3d96e054cc88/) | Russo 3D | royalty_free |
 | [Fridge Classic Retro](https://www.blendkit.com/asset-gallery-detail/d97f304d-55db-439b-a39c-c3b8f0fe3612/) | Nick Kotik | royalty_free |
+
+## Night Shift
+
+**Mateo** by **InfameDavid** · [Original character and CC BY license on BlendSwap](https://blendswap.com/blend/21793). This shot uses the adapted rig from *The Kitchen*, with new animation, hair and facial details. The mouse returns from the same scene, with updated ears, eyelids, feet and tail.
+
+The bedroom was rebuilt in Blender from a supplied Maya scene. The game on the monitor is animated geometry. Frame 167 was rendered in Houdini Solaris with Corgi Render and finished with AgX.

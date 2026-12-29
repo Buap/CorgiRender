@@ -22,6 +22,16 @@
 
 Watch the corkscrew curls as Mateo lifts his glass. The animation was assembled in Blender and rendered in Houdini Solaris using Corgi Render. The main pass used 128 samples per pixel. A second camera followed Mateo's head for a 512-sample hair pass, composited with Cryptomatte. All 384 frames are in the MP4. The preview above runs at 12 fps.
 
+## Night Shift
+
+[![A mouse leaps above the keyboard beside a sleeping Mateo, matching the jump on the CRT screen](images/night-shift.png)](https://raw.githubusercontent.com/Buap/CorgiRender/main/images/night-shift.png)
+
+*Player One fell asleep. Player Two took over.*
+
+[Full-size PNG · 3840 × 1676](https://raw.githubusercontent.com/Buap/CorgiRender/main/images/night-shift.png) &nbsp; · &nbsp; [Scene credits](CREDITS.md#night-shift)
+
+Animated in Blender, lit and shaded in Houdini Solaris, and rendered with Corgi Render at 768 samples per pixel.
+
 ## Work in Solaris
 
 Select **Corgi Render** in the Solaris viewport to light a USD stage. Adjust materials interactively, then use a USD Render ROP for the final frame. Beta 2 targets Houdini **22.0.466** and **22.0.508** on Windows. Each build has its own ZIP and Houdini package file. No installer is needed.
